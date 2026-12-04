@@ -4,7 +4,7 @@ Coursework 1 for Machine Learning and Data Analytics (6COSC017C), student 21238.
 
 A car app can show drivers a coupon for a bar, coffee house, take-away or restaurant nearby. Sending every coupon to everyone is easy, but a coupon that nobody uses still costs money. This project predicts which drivers will accept a coupon and then decides who is worth sending one to, when a used coupon earns money and a wasted one costs money.
 
-Live app: LINK_HERE
+Live app: https://ml-wiut-21238.streamlit.app/
 
 ## Data
 
